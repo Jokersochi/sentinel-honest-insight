@@ -69,7 +69,7 @@
 
 @layer base {
   * { @apply border-border; }
-  html { @apply dark; }
+  html { color-scheme: dark; }
   body {
     @apply bg-background text-foreground antialiased;
     font-feature-settings: "cv11", "ss01", "ss03";
